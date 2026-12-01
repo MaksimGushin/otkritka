@@ -1,0 +1,53 @@
+* { box-sizing: border-box; }
+:root { --pink:#ff8db8; --hot:#ff4f91; --cream:#fff2f7; --muted:#d6b8c7; }
+body { margin:0; min-height:100vh; display:grid; place-items:center; padding:24px 14px; color:var(--cream); background:radial-gradient(circle at 50% 0%, #57223d 0, #24121e 42%, #130b12 100%); font-family:Manrope,Arial,sans-serif; overflow-x:hidden; }
+.ambient { position:fixed; width:380px; height:380px; border-radius:50%; filter:blur(90px); opacity:.18; pointer-events:none; }
+.ambient-one { background:#ff4f91; top:-180px; left:-120px; }
+.ambient-two { background:#a64fff; bottom:-210px; right:-130px; }
+.app { width:min(100%,560px); min-height:720px; position:relative; z-index:1; padding:28px clamp(20px,5vw,42px) 20px; border:1px solid #ffffff20; border-radius:30px; background:linear-gradient(155deg,#321a2aee,#1c1019f5); box-shadow:0 28px 90px #0008, inset 0 1px #ffffff18; display:flex; flex-direction:column; }
+.topline { display:flex; align-items:center; gap:9px; color:#e7b9cd; font-size:9px; font-weight:800; letter-spacing:1.35px; }
+.topline span:last-child { margin-left:auto; opacity:.65; }
+.live-dot { width:7px;height:7px;border-radius:50%;background:#ff6e9f;box-shadow:0 0 12px #ff6e9f; }
+.screen { display:none; flex:1; flex-direction:column; justify-content:center; padding:38px 0 30px; animation:appear .5s ease both; }
+.screen.active { display:flex; }
+@keyframes appear { from {opacity:0;transform:translateY(12px)} to {opacity:1;transform:translateY(0)} }
+.eyebrow,.step { color:#ff9fc2; font-size:10px; font-weight:800; letter-spacing:2px; text-align:center; }
+.hero-heart { font-size:76px; text-align:center; margin:24px 0 12px; filter:drop-shadow(0 8px 20px #ff4f9166); animation:float 3s ease-in-out infinite; }
+@keyframes float {50%{transform:translateY(-9px) rotate(4deg)}}
+h1,h2 { font-family:Comfortaa,Manrope,sans-serif; text-align:center; line-height:1.22; letter-spacing:-1.3px; margin:12px 0 16px; font-size:clamp(29px,7vw,43px); }
+h1 em,h2 em { color:#ff91b9; font-style:normal; }
+h2 { font-size:clamp(27px,6vw,36px); }
+.lead { color:var(--muted); text-align:center; line-height:1.75; font-size:14px; max-width:420px; margin:0 auto 24px; }
+.notice { display:flex; align-items:center; gap:14px; padding:15px; border:1px solid #ff9fc233; border-radius:16px; background:#ff9fc20c; margin:4px 0 24px; }
+.notice>span { font-size:25px; }
+.notice b,.notice small { display:block; }
+.notice b { font-size:12px; margin-bottom:4px; }
+.notice small { font-size:10px; color:var(--muted); line-height:1.5; }
+.btn { border:0; width:100%; min-height:54px; border-radius:15px; padding:14px 18px; font:800 13px Manrope,sans-serif; cursor:pointer; transition:transform .18s,filter .18s,box-shadow .18s; }
+.btn:hover { transform:translateY(-2px); filter:brightness(1.08); }
+.btn:active { transform:scale(.98); }
+.primary { color:#351526; background:linear-gradient(110deg,#ffb0cc,#ff6fa5); box-shadow:0 10px 28px #ff4f9133; }
+.primary span { float:right; font-size:18px; line-height:14px; }
+.ghost { color:#ffe4ef; background:#ffffff0b; border:1px solid #ffffff24; }
+.button-stack { display:grid; gap:12px; width:100%; max-width:360px; margin:0 auto; }
+.tiny { color:#a98799; font-size:10px; line-height:1.6; text-align:center; margin:17px auto 0; }
+.big-emoji { font-size:55px; text-align:center; margin:24px 0 10px; }
+.runaway { position:relative; }
+.stamp { align-self:center; color:#ff9cbd; border:2px solid #ff7ca9; border-radius:8px; padding:10px 18px; margin:5px 0 17px; font-weight:900; letter-spacing:2px; font-size:12px; transform:rotate(-4deg); box-shadow:0 0 25px #ff4f9120; }
+.small-note { text-align:center; color:#dcb9ca; font-size:12px; line-height:1.8; margin:0 0 26px; }
+.reasons { display:grid; gap:10px; margin:4px 0 22px; }
+.reason { display:flex; gap:13px; padding:13px 14px; border:1px solid #ffffff15; border-radius:15px; background:#ffffff08; }
+.reason>span { font-size:22px; }
+.reason b { font-size:12px; }
+.reason p { color:#cbaebe; font-size:11px; line-height:1.55; margin:4px 0 0; }
+.final-heart { text-align:center; font-size:68px; margin:20px 0 4px; filter:drop-shadow(0 0 24px #ff4f91aa); animation:heartbeat 1.3s infinite; }
+@keyframes heartbeat {0%,100%{transform:scale(1)}15%{transform:scale(1.13)}30%{transform:scale(1)}45%{transform:scale(1.08)}}
+.final-message { color:#e6c6d4; text-align:center; font-size:13px; line-height:1.8; margin:5px auto 13px; max-width:430px; }
+.signature { font-family:Comfortaa,sans-serif; text-align:center; font-size:21px; color:#ff9fc2; margin:10px 0 24px; }
+.signature span { color:#ff5e99; }
+.restart { align-self:center; border:0; background:none; color:#b994a7; text-decoration:underline; font:11px Manrope,sans-serif; margin-top:17px; cursor:pointer; }
+footer { display:flex; justify-content:space-between; color:#8d6a7d; font-size:8px; font-weight:800; letter-spacing:1.2px; border-top:1px solid #ffffff12; padding-top:16px; }
+.hearts { position:fixed; inset:0; pointer-events:none; overflow:hidden; z-index:5; }
+.heart-particle { position:absolute; bottom:-30px; animation:rise linear forwards; opacity:0; }
+@keyframes rise { 10%{opacity:.9} 100%{transform:translateY(-110vh) rotate(35deg);opacity:0} }
+@media(max-width:420px) { body{padding:10px} .app{min-height:calc(100vh - 20px);border-radius:23px;padding:22px 19px 16px} .screen{padding:28px 0 24px} }
