@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#210f1b" />
+  <title>Аня, у тебя есть одна проблема ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div id="hearts" class="hearts" aria-hidden="true"></div>
+
+  <main class="app">
+    <div class="topline"><span class="live-dot"></span> СООБЩЕНИЕ ОСОБОЙ ВАЖНОСТИ <span>№  ❤️ 001</span></div>
+
+    <section class="screen active" id="screen-start">
+      <div class="eyebrow">ВНИМАНИЕ, АНЯ!</div>
+      <div class="hero-heart" aria-hidden="true">💌</div>
+      <h1>У тебя есть<br><em>одна проблема...</em></h1>
+      <p class="lead">Один человек тут кое-что скрывает. И, кажется, это уже невозможно держать в себе.</p>
+      <div class="notice"><span>🔎</span><div><b>Дело серьёзное</b><small>Рекомендуется дочитать до конца. Улыбка почти гарантирована.</small></div></div>
+      <button class="btn primary" id="startBtn">Так, и что там? <span>→</span></button>
+      <p class="tiny">Разработано с любовью. И небольшим количеством наглости.</p>
+    </section>
+
+    <section class="screen" id="screen-question">
+      <div class="step">ДЕЛО № 1 · ГЛАВНЫЙ ВОПРОС</div>
+      <div class="big-emoji">🕵️‍♀️</div>
+      <h2>Аня, ты случайно<br>не знаешь Максима?</h2>
+      <p class="lead">Такой симпатичный (по его собственному мнению), слегка вредный, но очень влюблённый мужчина.</p>
+      <div class="button-stack">
+        <button class="btn primary" id="knowBtn">Конечно знаю 😏</button>
+        <button class="btn ghost runaway" id="dontKnowBtn">Не знаю такого 🤨</button>
+      </div>
+      <p class="tiny" id="runawayHint">Подсказка: вторая кнопка подозрительно шустрая.</p>
+    </section>
+
+    <section class="screen" id="screen-confession">
+      <div class="step">ДЕЛО № 2 · РЕЗУЛЬТАТ РАССЛЕДОВАНИЯ</div>
+      <div class="big-emoji">🚨❤️</div>
+      <h2>Поймали с поличным!</h2>
+      <p class="lead">Максим официально признаётся: он безнадёжно, бесповоротно и совершенно добровольно влюблён в Аню.</p>
+      <div class="stamp">ОТМЕНИТЬ НЕВОЗМОЖНО</div>
+      <p class="small-note">Срок действия чувств: бессрочно.<br>Продление: автоматически, каждый день.</p>
+      <button class="btn primary" id="continueBtn">И что теперь? 👀 <span>→</span></button>
+    </section>
+
+    <section class="screen" id="screen-reasons">
+      <div class="step">ДЕЛО № 3 · ДОКАЗАТЕЛЬСТВА</div>
+      <h2>Почему именно ты?</h2>
+      <p class="lead">У следствия накопилось несколько неопровержимых улик.</p>
+      <div class="reasons">
+        <article class="reason"><span>✨</span><div><b>Твоя улыбка</b><p>Может починить даже самый отвратительный день. И это без инструкции.</p></div></article>
+        <article class="reason"><span>😂</span><div><b>Твой характер</b><p>С тобой никогда не скучно. Иногда страшновато, но точно не скучно.</p></div></article>
+        <article class="reason"><span>🏡</span><div><b>Рядом с тобой — дом</b><p>Где бы мы ни были, главное — что мы вместе.</p></div></article>
+        <article class="reason"><span>❤️</span><div><b>Ты — это ты</b><p>И мне не нужен никакой другой вариант. Даже со скидкой 90%.</p></div></article>
+      </div>
+      <button class="btn primary" id="finalBtn">Перейти к главному ❤️ <span>→</span></button>
+    </section>
+
+    <section class="screen final-screen" id="screen-final">
+      <div class="step">ДЕЛО ЗАКРЫТО · ЛЮБОВЬ ДОКАЗАНА</div>
+      <div class="final-heart">❤️</div>
+      <h2>Аня, я тебя<br><em>очень люблю!</em></h2>
+      <p class="final-message">Спасибо, что ты есть у меня. За твой смех, за наши моменты, за тепло и за то, что каждый день рядом с тобой становится особенным.</p>
+      <p class="final-message">Я бы снова выбрал тебя. В этой жизни, в следующей и даже если бы выбор был между тобой и бесконечной пиццей. Ну… тебя. ❤️</p>
+      <div class="signature">Твой Максим <span>♥</span></div>
+      <button class="btn primary" id="hugBtn">Обнять Максима (виртуально) 🤗</button>
+      <p class="tiny" id="hugMessage">P.S. Виртуальные объятия — это хорошо. Настоящие доступны при личной встрече.</p>
+      <button class="restart" id="restartBtn">Пройти расследование ещё раз ↻</button>
+    </section>
+
+    <footer><span>СДЕЛАНО МАКСИМОМ</span><span>С ЛЮБОВЬЮ К АНЕ ♥</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
